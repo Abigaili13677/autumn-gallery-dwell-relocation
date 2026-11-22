@@ -1,0 +1,3 @@
+scope,min_retained,max_queue_minutes,window_minutes
+all,0.85,18,15
+step_free,0.92,12,15

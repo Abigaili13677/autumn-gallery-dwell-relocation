@@ -1,0 +1,4 @@
+plan,state,robots_zone,shared_room,talk_zone,observed_from,observed_through
+P1,trial,F,C,G,2026-11-19,2026-11-25
+P2,proposed,C,C,G,,
+P3,proposed,F,C,I,,

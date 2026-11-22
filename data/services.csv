@@ -1,0 +1,6 @@
+exhibit,area_base,area_trial,experience,alternatives,crowd_capacity,spillover
+robots,G,F,hands_on,optics|workshop,8,C
+optics,F,F,hands_on,robots,7,C
+workshop,C,C,guided,robots|optics,9,G
+restroom,E,E,rest,,10,I
+talk,G,G,guided,workshop,7,I
