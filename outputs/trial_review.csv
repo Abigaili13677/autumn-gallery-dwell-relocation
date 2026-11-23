@@ -1,0 +1,5 @@
+metric,base,trial,p_value,significant,direction
+停留占比 stay_share,0.795,0.754,0.0609,False,flat
+排队分钟 queue_minutes,0.475,0.714,0.3227,False,flat
+整场讲解参与 sessions,0.133,0.089,0.2023,False,flat
+完整路线比例 complete,0.604,0.562,0.46,False,flat

@@ -1,0 +1,7 @@
+plan,state,scope,n_families,retention_rate,retention_ci95,min_required,queue_breach_rate,max_queue_minutes,over_capacity_windows,insufficient_windows,entry_ok,second_floor_ok,approved,watch_items
+P1,trial,all,145,0.669,0.5889-0.7403,0.85,0.0,18,0,0,True,True,False,V00-01(any) 体验丢失: ['restroom'] | V00-04(any) 体验丢失: ['restroom'] | V00-07(any) 体验丢失: ['restroom'] | V00-10(step_free) 体验丢失: ['restroom'] | V01-01(any) 体验丢失: ['restroom'] | V01-04(any) 体验丢失: ['restroom']
+P1,trial,step_free,39,0.7692,0.6166-0.8735,0.92,0.0,12,0,0,True,True,False,V00-10(step_free) 体验丢失: ['restroom'] | V04-10(step_free) 体验丢失: ['restroom'] | V05-05(step_free) 体验丢失: ['restroom'] | V06-10(step_free) 体验丢失: ['restroom'] | V07-10(step_free) 体验丢失: ['restroom'] | V08-10(step_free) 体验丢失: ['restroom']
+P2,proposed,all,145,1.0,0.9742-1.0,0.85,0.0,18,0,0,True,True,True,3 个低占用窗口覆盖天数不足，仅列入观察不阻断
+P2,proposed,step_free,39,1.0,0.9103-1.0,0.92,0.0,12,0,0,True,True,True,3 个低占用窗口覆盖天数不足，仅列入观察不阻断
+P3,proposed,all,145,0.669,0.5889-0.7403,0.85,0.0,18,0,0,True,True,False,V00-01(any) 体验丢失: ['restroom'] | V00-04(any) 体验丢失: ['restroom'] | V00-07(any) 体验丢失: ['restroom'] | V00-10(step_free) 体验丢失: ['restroom'] | V01-01(any) 体验丢失: ['restroom'] | V01-04(any) 体验丢失: ['restroom']
+P3,proposed,step_free,39,0.7692,0.6166-0.8735,0.92,0.0,12,0,0,True,True,False,V00-10(step_free) 体验丢失: ['restroom'] | V04-10(step_free) 体验丢失: ['restroom'] | V05-05(step_free) 体验丢失: ['restroom'] | V06-10(step_free) 体验丢失: ['restroom'] | V07-10(step_free) 体验丢失: ['restroom'] | V08-10(step_free) 体验丢失: ['restroom']

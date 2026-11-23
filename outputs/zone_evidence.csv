@@ -1,0 +1,13 @@
+layout,zone,engaged_families,queue_families,spillover_confirmed_families,inferred_spillover_families,mean_stay_share_excl_spill,n_observed
+base,C,26,0,22,19,0.2173,180
+base,E,12,4,0,0,0.1459,90
+base,F,7,19,0,0,0.1258,150
+base,G,12,15,0,0,0.1296,150
+base,I,0,0,0,19,0.2192,240
+base,X,0,0,0,0,0.2084,240
+trial,C,10,6,20,7,0.1528,91
+trial,E,0,0,0,0,0.0,0
+trial,F,8,7,0,0,0.1689,91
+trial,G,9,9,0,6,0.12,112
+trial,I,0,0,0,9,0.2083,112
+trial,X,0,0,0,0,0.168,112

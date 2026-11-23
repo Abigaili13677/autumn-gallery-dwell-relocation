@@ -1,0 +1,7 @@
+reason,layout,total,consistent,rate,ci_low,ci_high
+engaged,base,57,57,1.0,0.9369,1.0
+engaged,trial,27,27,1.0,0.8754,1.0
+passing,base,48,48,1.0,0.9259,1.0
+passing,trial,23,23,1.0,0.8569,1.0
+queue,base,38,38,1.0,0.9082,1.0
+queue,trial,22,22,1.0,0.8513,1.0
